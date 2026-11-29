@@ -23,3 +23,7 @@
 
 打包用的 LÖVE 11.5 及 love-android 遵循其各自的许可（zlib / Apache-2.0），未做修改分发，
 仅在构建期从上游源码编译。
+
+## 第三方许可证全文
+
+`licenses/` 里是随分发附带的第三方许可证原文：Ark Pixel / Fusion Pixel / Galmuri 三款字体（SIL OFL 1.1）、Dobby（Apache-2.0）、LÖVE（zlib）。构建时这些文件会拷进 APK（`assets/LICENSE` 与 `assets/licenses/`）。
