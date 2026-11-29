@@ -113,6 +113,10 @@ jobs:
           cp -r -f ./android/res/* love-android/app/src/main/res/
           7z x dummy.love -olove-android/app/src/embed/assets/ > /dev/null
           cp -f ./game.love love-android/app/src/embed/assets/game.love
+          # ---- 许可证随包分发：第三方字体/库要求分发时附带全文 ----
+          cp LICENSE love-android/app/src/embed/assets/LICENSE
+          mkdir -p love-android/app/src/embed/assets/licenses
+          cp licenses/*.txt love-android/app/src/embed/assets/licenses/
           ls -lh love-android/app/src/embed/assets/
 
       - name: Decode keystore
